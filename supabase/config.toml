@@ -1,0 +1,2 @@
+[functions.hina-agent]
+verify_jwt = true
